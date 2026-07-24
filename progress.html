@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>GlowUp Progress</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+
+<body>
+
+
+<div class="app">
+
+
+
+<header>
+
+<h1>📸 Progress</h1>
+
+<p>나의 변화 기록</p>
+
+</header>
+
+
+
+
+
+<section class="card">
+
+
+<h2>📷 오늘의 변화 사진</h2>
+
+
+<input 
+type="file"
+id="photoInput"
+accept="image/*"
+>
+
+
+
+<img
+id="preview"
+style="
+display:none;
+width:100%;
+margin-top:20px;
+border-radius:20px;
+"
+>
+
+
+
+<p id="date"></p>
+
+
+
+<button onclick="savePhoto()">
+
+💾 기록 저장
+
+</button>
+
+
+
+</section>
+
+
+
+
+
+
+
+<section class="card">
+
+
+<h2>🔥 나의 기록</h2>
+
+
+<div id="gallery">
+
+</div>
+
+
+</section>
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+<nav class="bottom-nav">
+
+
+<a href="index.html">
+
+🏠
+
+<span>
+홈
+</span>
+
+</a>
+
+
+
+<a href="workout.html">
+
+🏋️
+
+<span>
+운동
+</span>
+
+</a>
+
+
+
+<a href="progress.html">
+
+📸
+
+<span>
+기록
+</span>
+
+</a>
+
+
+
+<a href="calendar.html">
+
+📅
+
+<span>
+달력
+</span>
+
+</a>
+
+
+
+</nav>
+
+
+
+
+
+
+
+<script src="progress.js"></script>
+
+
+</body>
+
+
+</html>

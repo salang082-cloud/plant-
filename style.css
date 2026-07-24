@@ -1,0 +1,420 @@
+* {
+
+    box-sizing: border-box;
+
+    font-family:
+    "Pretendard",
+    "Apple SD Gothic Neo",
+    sans-serif;
+
+}
+
+
+
+body {
+
+    margin:0;
+
+    min-height:100vh;
+
+    background:
+    linear-gradient(
+    135deg,
+    #667eea,
+    #764ba2
+    );
+
+    display:flex;
+
+    justify-content:center;
+
+    padding:20px;
+
+}
+
+
+
+
+.app {
+
+    width:100%;
+
+    max-width:430px;
+
+    padding-bottom:100px;
+
+}
+
+
+
+
+header {
+
+    color:white;
+
+    text-align:center;
+
+    margin-bottom:25px;
+
+}
+
+
+
+header h1 {
+
+    font-size:42px;
+
+    margin:0;
+
+}
+
+
+
+header p {
+
+    opacity:0.9;
+
+}
+
+
+
+
+
+
+.card {
+
+    background:white;
+
+    border-radius:25px;
+
+    padding:22px;
+
+    margin-bottom:20px;
+
+    box-shadow:
+    0 10px 25px rgba(0,0,0,0.15);
+
+}
+
+
+
+.card h2 {
+
+    margin-top:0;
+
+}
+
+
+
+
+
+
+
+#dday {
+
+    font-size:45px;
+
+    font-weight:bold;
+
+    color:#667eea;
+
+    text-align:center;
+
+}
+
+
+
+
+
+
+.task {
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    margin:15px 0;
+
+    font-size:18px;
+
+}
+
+
+
+.task input {
+
+    width:22px;
+
+    height:22px;
+
+}
+
+
+
+
+
+
+
+.progress-box {
+
+    height:18px;
+
+    background:#eeeeee;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+}
+
+
+
+#progress {
+
+    width:0%;
+
+    height:100%;
+
+    background:
+    linear-gradient(
+    90deg,
+    #667eea,
+    #764ba2
+    );
+
+    transition:0.3s;
+
+}
+
+
+
+
+
+#percent {
+
+    text-align:center;
+
+    font-weight:bold;
+
+}
+
+
+
+
+
+
+button {
+
+    width:100%;
+
+    padding:17px;
+
+    margin-bottom:15px;
+
+    border:none;
+
+    border-radius:20px;
+
+    background:white;
+
+    color:#667eea;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    box-shadow:
+    0 8px 20px rgba(0,0,0,0.15);
+
+    transition:0.2s;
+
+}
+
+
+
+button:hover {
+
+    transform:scale(1.03);
+
+}
+
+
+
+
+
+
+/* 아래 앱 메뉴 */
+
+
+.bottom-nav {
+
+
+    position:fixed;
+
+
+    bottom:20px;
+
+
+    left:50%;
+
+
+    transform:translateX(-50%);
+
+
+
+    width:90%;
+
+
+    max-width:400px;
+
+
+    background:white;
+
+
+    border-radius:25px;
+
+
+
+    display:flex;
+
+
+    justify-content:space-around;
+
+
+    padding:12px;
+
+
+
+    box-shadow:
+
+    0 10px 25px rgba(0,0,0,0.2);
+
+
+}
+
+
+
+
+.bottom-nav a {
+
+
+    text-decoration:none;
+
+
+    color:#667eea;
+
+
+    display:flex;
+
+
+    flex-direction:column;
+
+
+    align-items:center;
+
+
+    font-size:22px;
+
+
+}
+
+
+
+
+.bottom-nav span {
+
+
+    font-size:12px;
+
+
+    margin-top:3px;
+
+
+}
+
+
+
+
+
+
+/* 달력 */
+
+
+#calendar {
+
+
+    display:grid;
+
+
+    grid-template-columns:
+    repeat(7,1fr);
+
+
+    gap:8px;
+
+
+}
+
+
+
+#calendar div {
+
+
+    background:#f2f2f2;
+
+
+    padding:12px;
+
+
+    border-radius:12px;
+
+
+    text-align:center;
+
+
+}
+
+
+
+
+
+
+/* 사진 */
+
+
+#gallery img {
+
+
+    width:100%;
+
+
+    border-radius:20px;
+
+
+    margin-top:15px;
+
+
+}
+
+
+
+input[type="file"] {
+
+
+    width:100%;
+
+
+    padding:12px;
+
+
+    border-radius:15px;
+
+
+    background:#f3f3f3;
+
+
+}
